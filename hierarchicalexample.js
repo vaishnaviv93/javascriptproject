@@ -1,4 +1,4 @@
-class Employee{
+/*class Employee{
 
     constructor(name, empId){
 
@@ -43,3 +43,4 @@ d2.testCode();
 const d3 = new Designer("Chinnu", 868685);
 d3.empDetails();
 d3.designUI();
+*/
